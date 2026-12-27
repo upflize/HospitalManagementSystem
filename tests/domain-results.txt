@@ -1,0 +1,26 @@
+PASS: Unique IDs across subclasses and constructors
+PASS: No-argument patient defaults
+PASS: No-argument doctor defaults
+PASS: Invalid constructor values use safe defaults
+PASS: Invalid patient constructor values use safe defaults
+PASS: Invalid setters preserve previous state
+PASS: Invalid diagnosis preserves previous state
+PASS: Age boundaries 0 and 120
+PASS: Charge 2000 to 5000: 7000
+PASS: Pay 3000 from 7000: 4000
+PASS: Overpayment rejected: 4000
+PASS: Invalid amount rejected for both operations: 0.0
+PASS: Invalid amount rejected for both operations: -1.0
+PASS: Invalid amount rejected for both operations: NaN
+PASS: Invalid amount rejected for both operations: Infinity
+PASS: Invalid amount rejected for both operations: -Infinity
+PASS: Nonfinite result rejected (overflow)
+PASS: Exact payment leaves zero balance
+PASS: Existing references are reused
+PASS: Department protects array without copying doctors
+PASS: Appointment shows original specialization
+PASS: Appointment shows updated specialization via shared reference
+PASS: Appointment displays owned details
+PASS: Blank detail values use safe defaults
+PASS: Overridden methods selected through Person references
+All domain tests passed.

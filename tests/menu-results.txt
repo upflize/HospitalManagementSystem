@@ -1,0 +1,319 @@
+=== Polymorphism demonstration ===
+Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 5000.0
+Patient | ID: 2, Name: Daniyar Omar, Age: 31, Diagnosis: Allergic rhinitis, Balance: 0.0
+Patient | ID: 3, Name: Mira Toleu, Age: 42, Diagnosis: Routine checkup, Balance: 2500.0
+Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: General Medicine, Salary: 450000.0
+Doctor | ID: 5, Name: Dana Nur, Age: 35, Specialization: Neurology, Salary: 480000.0
+Doctor | ID: 6, Name: Timur Ali, Age: 46, Specialization: Dermatology, Salary: 520000.0
+
+=== Shared doctor reference: before update ===
+Appointment
+  Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 5000.0
+  Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: General Medicine, Salary: 450000.0
+  Date: 2027-01-04, Time: 09:00, Room: 101
+=== Shared doctor reference: after update ===
+Appointment
+  Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 5000.0
+  Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Internal Medicine, Salary: 450000.0
+  Date: 2027-01-04, Time: 09:00, Room: 101
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 5000.0
+Patient | ID: 2, Name: Daniyar Omar, Age: 31, Diagnosis: Allergic rhinitis, Balance: 0.0
+Patient | ID: 3, Name: Mira Toleu, Age: 42, Diagnosis: Routine checkup, Balance: 2500.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Internal Medicine, Salary: 450000.0
+Doctor | ID: 5, Name: Dana Nur, Age: 35, Specialization: Neurology, Salary: 480000.0
+Doctor | ID: 6, Name: Timur Ali, Age: 46, Specialization: Dermatology, Salary: 520000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Department: General Care
+Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Internal Medicine, Salary: 450000.0
+Doctor | ID: 6, Name: Timur Ali, Age: 46, Specialization: Dermatology, Salary: 520000.0
+Department: Neurology
+Doctor | ID: 5, Name: Dana Nur, Age: 35, Specialization: Neurology, Salary: 480000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Appointment
+  Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 5000.0
+  Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Internal Medicine, Salary: 450000.0
+  Date: 2027-01-04, Time: 09:00, Room: 101
+Appointment
+  Patient | ID: 2, Name: Daniyar Omar, Age: 31, Diagnosis: Allergic rhinitis, Balance: 0.0
+  Doctor | ID: 5, Name: Dana Nur, Age: 35, Specialization: Neurology, Salary: 480000.0
+  Date: 2027-01-04, Time: 10:30, Room: 202
+Appointment
+  Patient | ID: 3, Name: Mira Toleu, Age: 42, Diagnosis: Routine checkup, Balance: 2500.0
+  Doctor | ID: 6, Name: Timur Ali, Age: 46, Specialization: Dermatology, Salary: 520000.0
+  Date: 2027-01-05, Time: 11:00, Room: 103
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Internal Medicine, Salary: 450000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Success.
+Current balance: 7000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Success.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: transaction rejected.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: transaction rejected.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: transaction rejected.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: transaction rejected.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: transaction rejected.
+Current balance: 4000.0
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter new specialization: Success: specialization updated.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Appointment
+  Patient | ID: 1, Name: Amina Sapar, Age: 24, Diagnosis: Migraine, Balance: 4000.0
+  Doctor | ID: 4, Name: Arman Bek, Age: 39, Specialization: Cardiology, Salary: 450000.0
+  Date: 2027-01-04, Time: 09:00, Room: 101
+Appointment
+  Patient | ID: 2, Name: Daniyar Omar, Age: 31, Diagnosis: Allergic rhinitis, Balance: 0.0
+  Doctor | ID: 5, Name: Dana Nur, Age: 35, Specialization: Neurology, Salary: 480000.0
+  Date: 2027-01-04, Time: 10:30, Room: 202
+Appointment
+  Patient | ID: 3, Name: Mira Toleu, Age: 42, Diagnosis: Routine checkup, Balance: 2500.0
+  Doctor | ID: 6, Name: Timur Ali, Age: 46, Specialization: Dermatology, Salary: 520000.0
+  Date: 2027-01-05, Time: 11:00, Room: 103
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter new specialization: Error: invalid specialization.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Error: ID not found.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Error: ID not found.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Error: enter a valid integer.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Enter ID: Enter amount: Error: enter a valid number.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Error: enter a valid integer.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Error: unknown menu option.
+
+===== HOSPITAL MANAGEMENT SYSTEM =====
+1 - Display all patients
+2 - Display all doctors
+3 - Display departments and their doctors
+4 - Display appointments and their details
+5 - Find a person by ID
+6 - Add a patient charge
+7 - Pay a patient bill
+8 - Update a doctor's specialization
+0 - Exit
+Choose option: Goodbye!
